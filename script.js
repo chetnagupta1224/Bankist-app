@@ -65,34 +65,85 @@ const inputClosePin = document.querySelector('.form__input--pin');
 /////////////////////////////////////////////////
 // LECTURES
 
-const currencies = new Map([
-  ['USD', 'United States dollar'],
-  ['EUR', 'Euro'],
-  ['GBP', 'Pound sterling'],
-]);
+// const currencies = new Map([
+//   ['USD', 'United States dollar'],
+//   ['EUR', 'Euro'],
+//   ['GBP', 'Pound sterling'],
+// ]);
 
-const movements = [200, 450, -400, 3000, -650, -130, 70, 1300];
+// const movements = [200, 450, -400, 3000, -650, -130, 70, 1300];
 
-/////////////////////////////////////////////////
+// /////////////////////////////////////////////////
 
-// array methods
+// // array methods
 
-let arr = ['a', 'b', 'c', 'd', 'e'];
+// let arr = ['a', 'b', 'c', 'd', 'e'];
 
-// slice - extract any part of the array, without changing the original array
-// [begin, end)
-console.log(arr.slice(2));
-console.log(arr.slice(2, 3));
+// // slice - extract any part of the array, without changing the original array
+// // [begin, end)
+// console.log(arr.slice(2));
+// console.log(arr.slice(2, 3));
 
-console.log(arr.slice(-2));
-console.log(arr.slice(1, -2)); // will extract from one up until the last two elements
-console.log(arr.slice());
-console.log([...arr]);
+// console.log(arr.slice(-2));
+// console.log(arr.slice(1, -2)); // will extract from one up until the last two elements
+// console.log(arr.slice());
+// console.log([...arr]);
 
-// SPLICE
-// works almost the same, but it changes the original array
+// // SPLICE
+// // [begin, number of elements to delete]
+// // works almost the same, but it changes the original array
 
-console.log(arr.splice)
+// console.log(arr.splice(2));
+// console.log(arr); // extracted element will be gone from the original array
+
+// // use case - simply remove the last element from the array
+// arr.splice(-1);
+
+// // REVERSE
+// // mutate the original array
+
+
+// arr = ['a', 'b', 'c', 'd', 'e'];
+// const arr2 = ['j', 'k', 'l', 'm', 'n'];
+
+// console.log(arr2.reverse()); 
+
+// // concate
+
+// const letters = arr.concat(arr2);
+// console.log(letters);
+
+// // or
+// console.log([...arr, ...arr2]);
+
+// // JOIN
+// // output will be the string with the letter we specified
+// console.log(letters.join('-'));
+
+// at method
+// difference - 
+
+const arr = [23, 11, 64]
+console.log(arr[0]);
+console.log(arr.at(1));
+
+// to get the last element of the array - traditional method
+console.log(arr[arr.length - 1]);
+// new
+console.log(arr.slice(-1)[0]);
+// or
+console.log(arr.at(-1));
+
+// LOOPING ARRAY - forEach
+
+
+
+
+
+
+
+
+
 
 
 
